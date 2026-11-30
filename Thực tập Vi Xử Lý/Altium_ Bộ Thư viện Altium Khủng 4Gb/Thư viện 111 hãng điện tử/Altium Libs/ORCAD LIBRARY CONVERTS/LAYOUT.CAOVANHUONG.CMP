@@ -1,0 +1,15 @@
+Component   : RESISTOR 2W STAND.CAOVANHUONG
+PCB Library : LAYOUT.CAOVANHUONG.PcbLib
+Date        : 10/15/2012
+Time        : 4:38:03 PM
+
+
+
+Dimension : 0.765 x 0.346 in
+
+ Layer(s)              Pads(s)  Tracks(s)  Fill(s)  Arc(s)  Text(s)
+--------------------------------------------------------------------
+ Top Overlay                 0          1        0       1        2
+ Multi Layer                 2          0        0       0        0
+--------------------------------------------------------------------
+ Total                       2          1        0       1        2
