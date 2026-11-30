@@ -1,0 +1,124 @@
+﻿STEPOUT Translation Log
+==============================================================================
+Date:               Wed, Sep 19, 2012
+Time:               10:18:41
+Translator Version: Mechanical Desktop 2011 (built on Feb 18 2011)
+AutoCAD Version:    18.2s (LMS Tech) on Microsoft Windows NT Version 6.1 (x64)
+Log file:          
+G:\Applications\Altium\CernLib\StepLib\BGA1156C100P34X34_3500X3500X335.xlo
+Translating From:   BGA1156C100P34X34_3500X3500X335.dwg
+Translating To:    
+G:\Applications\Altium\CernLib\StepLib\BGA1156C100P34X34_3500X3500X335.stp
+==============================================================================
+
+Options obtained from:  C:\Users\admchouv\AppData\Local\Temp\TempSTEPOUT.opt
+
+Options Description: 
+Application Protocol: 214 International Standard
+Conformance Class:    2
+Units Selected:       Millimeters
+Validation Properties: No
+Author:               
+Organization:         
+Address Line 1:       
+Address Line 2:       
+Address Line 3:       
+==============================================================================
+
+Translation phase
+
+
+
+==============================================================================
+AutoCAD Entity Summary
+
+
+Entity                                    Encountered  Processed   Errors
+========================================  ===========  =========  =========
+Solid (3D)                                       1159       1159          0
+Layer                                               1          1          0
+                                          ===========  =========  =========
+Totals                                           1160       1160          0
+
+==============================================================================
+
+
+STEP Entity Summary
+
+Description                                        Count
+=================================================  =====
+axis2_placement_3d                                       6977
+cartesian_point                                         10543
+circle                                                   3480
+closed_shell                                             1159
+cylindrical_surface                                         6
+direction                                               14008
+edge_curve                                               3534
+edge_loop                                                4652
+face_bound                                               1156
+face_outer_bound                                         3496
+geometric_representation_context_extern                     1
+line                                                       54
+manifold_solid_brep                                      1159
+oriented_edge                                            7068
+plane                                                    1178
+representation_context_extern                               1
+spherical_surface                                        2312
+vector                                                     54
+vertex_point                                             3512
+plane_angle_unit_extern                                     2
+product_related_product_category                            1
+conversion_based_unit_extern                                1
+application_context                                         1
+product_context                                             1
+solid_angle_unit_extern                                     1
+product_definition_context                                  1
+plane_angle_measure_with_unit                               1
+dimensional_exponents                                       1
+advanced_brep_shape_representation                          1
+product                                                     1
+named_unit_extern                                           4
+product_definition_shape                                    1
+si_unit_extern                                              3
+advanced_face                                            3496
+shape_representation                                        1
+product_definition                                          1
+length_unit_extern                                          1
+product_category                                            1
+shape_definition_representation                             1
+global_unit_assigned_context_extern                         1
+uncertainty_measure_with_unit                               1
+global_uncertainty_assigned_context_extern                  1
+application_protocol_definition                             1
+person                                                      4
+organization                                                4
+person_and_organization                                     4
+person_and_organization_role                                4
+product_definition_formation_with_specified_source          1
+shape_representation_relationship                           1
+colour_rgb                                                  2
+fill_area_style                                             2
+fill_area_style_colour                                      2
+presentation_layer_assignment                               1
+presentation_style_assignment                               2
+styled_item                                              1159
+surface_side_style                                          2
+surface_style_fill_area                                     2
+surface_style_usage                                         2
+mechanical_design_geometric_presentation_representation        1
+applied_person_and_organization_assignment                  4
+external_map                                                5
+file_description                                            1
+file_name                                                   1
+file_schema                                                 1
+                                                      =====
+Total                                                 69080
+
+Error Message Summary:
+No errors.
+
+
+
+Elapsed processor time: 00:00:03
+Elapsed clock time: 00:00:03
+

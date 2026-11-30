@@ -1,0 +1,136 @@
+﻿STEPOUT Translation Log
+==============================================================================
+Date:               Tue, Sep 11, 2012
+Time:               08:53:49
+Translator Version: Mechanical Desktop 2011 (built on Feb 18 2011)
+AutoCAD Version:    18.2s (LMS Tech) on Microsoft Windows NT Version 6.1 (x64)
+Log file:          
+G:\Applications\Altium\CernLib\StepLib\E-TEC_BPQ400-0830-20AA95.xlo
+Translating From:   E-TEC_BPQ400-0830-20AA95.dwg
+Translating To:    
+G:\Applications\Altium\CernLib\StepLib\E-TEC_BPQ400-0830-20AA95.stp
+==============================================================================
+
+Options obtained from:  C:\Users\admchouv\AppData\Local\Temp\TempSTEPOUT.opt
+
+Options Description: 
+Application Protocol: 214 International Standard
+Conformance Class:    2
+Units Selected:       Millimeters
+Validation Properties: No
+Author:               
+Organization:         
+Address Line 1:       
+Address Line 2:       
+Address Line 3:       
+==============================================================================
+
+Translation phase
+
+
+
+==============================================================================
+AutoCAD Entity Summary
+
+
+Entity                                    Encountered  Processed   Errors
+========================================  ===========  =========  =========
+Solid (3D)                                        414        414          0
+Layer                                               1          1          0
+                                          ===========  =========  =========
+Totals                                            415        415          0
+
+==============================================================================
+
+
+STEP Entity Summary
+
+Description                                        Count
+=================================================  =====
+axis2_placement_3d                                       8554
+bounded_surface_extern                                      8
+b_spline_curve_with_knots                                   8
+b_spline_surface_extern                                     8
+b_spline_surface_with_knots                                19
+b_spline_surface_with_knots_extern                          8
+cartesian_point                                         15774
+circle                                                   5060
+closed_shell                                              414
+conical_surface                                            64
+cylindrical_surface                                      1690
+direction                                               19200
+edge_curve                                               7164
+edge_loop                                                3972
+ellipse                                                     4
+face_bound                                                456
+face_outer_bound                                         3516
+geometric_representation_context_extern                     1
+geometric_representation_item_extern                        8
+line                                                     2092
+manifold_solid_brep                                       414
+oriented_edge                                           14328
+plane                                                     935
+rational_b_spline_surface_extern                            8
+representation_context_extern                               1
+representation_item_extern                                  8
+spherical_surface                                         800
+surface_extern                                              8
+vector                                                   2092
+vertex_point                                             4876
+plane_angle_unit_extern                                     2
+product_related_product_category                            1
+conversion_based_unit_extern                                1
+application_context                                         1
+product_context                                             1
+solid_angle_unit_extern                                     1
+product_definition_context                                  1
+plane_angle_measure_with_unit                               1
+dimensional_exponents                                       1
+advanced_brep_shape_representation                          1
+product                                                     1
+named_unit_extern                                           4
+product_definition_shape                                    1
+si_unit_extern                                              3
+advanced_face                                            3516
+shape_representation                                        1
+product_definition                                          1
+length_unit_extern                                          1
+product_category                                            1
+shape_definition_representation                             1
+global_unit_assigned_context_extern                         1
+uncertainty_measure_with_unit                               1
+global_uncertainty_assigned_context_extern                  1
+application_protocol_definition                             1
+person                                                      4
+organization                                                4
+person_and_organization                                     4
+person_and_organization_role                                4
+product_definition_formation_with_specified_source          1
+shape_representation_relationship                           1
+colour_rgb                                                  4
+fill_area_style                                             4
+fill_area_style_colour                                      4
+presentation_layer_assignment                               1
+presentation_style_assignment                               4
+styled_item                                               414
+surface_side_style                                          4
+surface_style_fill_area                                     4
+surface_style_usage                                         4
+mechanical_design_geometric_presentation_representation        1
+applied_person_and_organization_assignment                  4
+external_map                                                5
+rational_b_spline_surface_with_knots                        8
+file_description                                            1
+file_name                                                   1
+file_schema                                                 1
+                                                      =====
+Total                                                 95517
+
+Error Message Summary:
+No errors.
+
+
+
+Elapsed processor time: 00:00:03
+Elapsed clock time: 00:00:03
+
